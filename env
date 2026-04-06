@@ -1,0 +1,5 @@
+PORT=4000
+MONGO_URI=mongodb+srv://divyanshkhandelwal_db_user:test1234@cluster0.qx0vwym.mongodb.net/?appName=Cluster0
+
+
+
